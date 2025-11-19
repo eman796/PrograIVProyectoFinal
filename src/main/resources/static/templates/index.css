@@ -1,47 +1,144 @@
+/* Tema general rojo */
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #fdfdfd; /* fondo claro para contraste */
+    color: #222;
+}
 
+/* Barra de navegación */
 #Barra ul {
-    list-style-type: none;
-    margin: 10px;
-    padding: 20px;
-    overflow: hidden;
+    list-style: none;
+    margin: 0;
+    padding: 0;
     display: flex;
     justify-content: center;
     align-items: center;
-    background-color: #4CAF50;
-    border-radius: 10px;
+    background: linear-gradient(90deg, #c62828, #b71c1c); /* rojo intenso */
+    border-radius: 0;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
 }
 
-#Barra ul li  {
-    display: block;
-    color: black;
-    text-align: center;
-    padding: 14px 16px;
-    text-decoration: none;
-    font-family: Arial, sans-serif;
-    font-size: 18px;
+#Barra ul li {
+    margin: 0 10px;
 }
-#Barra ul li a {
+
+#Barra ul li a,
+#Barra ul li button {
     display: block;
-    color: black;
+    color: #fff;
     text-align: center;
-    padding: 14px 16px;
+    padding: 12px 18px;
     text-decoration: none;
-    font-family: Arial, sans-serif;
-    font-size: 18px;
+    font-size: 16px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    background: transparent;
+    border: none;
+    cursor: pointer;
 }
+
+#Barra ul li a:hover,
+#Barra ul li button:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+/* Imágenes */
 img {
     width: 240px;
     height: 360px;
     border-radius: 15px;
     margin: 20px;
+    object-fit: cover;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
 }
 
+img:hover {
+    transform: scale(1.05);
+}
+
+/* Galería */
 #Imagenes ul {
-    list-style-type: none;
-    margin: 10px;
-    padding: 20px;
-    overflow: hidden;
+    list-style: none;
+    margin: 20px auto;
+    padding: 0;
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
-    align-items: center;
+    gap: 20px;
+}
+
+/* Footer */
+footer {
+    background: #b71c1c; /* rojo oscuro */
+    color: #f1f1f1;
+    padding: 30px 20px;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    border-top: 4px solid #c62828;
+}
+
+footer div {
+    flex: 1 1 200px;
+    margin: 10px;
+}
+
+footer h1 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: #ffebee; /* rojo muy claro para contraste */
+}
+
+footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+footer ul li {
+    margin: 8px 0;
+    font-size: 16px;
+}
+
+footer a {
+    color: #ffebee;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: #fff;
+}
+
+/* Redes sociales */
+#RedesUL {
+    display: flex;
+    gap: 15px;
+}
+
+#RedesUL li {
+    background: #c62828;
+    color: #fff;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: transform 0.3s ease, background 0.3s ease;
+    cursor: pointer;
+}
+
+#RedesUL li:hover {
+    background: #d32f2f;
+    transform: scale(1.1);
+}
+
+/* Footer siempre abajo */
+html, body {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+body > *:not(footer) {
+    flex: 1;
 }

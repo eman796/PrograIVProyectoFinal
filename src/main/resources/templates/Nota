@@ -7,3 +7,31 @@ Respecto al proyecto como tal, yo piendo poner el contecto en la misma cosa de "
 En contacto.html, linea 16 a quien sabe cual, en honor a:
 MIna sharon myoi, SAna minatozaki y hirai MOmo (MISAMO de JYP TWICE) - Identity - Haute Couture - 2024 - JYP Entertainment.
 No se porque me acorde de esa cancion, pero bueno, otra referencia mas
+
+EN b.sql, no la termine por completo por el partido de CR. La BD que MS Copilot me genero completa es la siguiente:
+Tabla: Usuarios
+id_usuario, nombre, apellido, email, telefono, contraseña, fecha_registro
+
+Tabla: Productos
+id_producto, nombre, descripcion, precio, stock, categoria_id, fecha_creacion
+
+Tabla: Categorias
+id_categoria, nombre, descripcion
+
+Tabla: Ventas
+id_venta, id_usuario, fecha_venta, total, metodo_pago
+
+Tabla: DetalleVentas
+id_detalle, id_venta, id_producto, cantidad, precio_unitario
+
+Tabla: Reparaciones
+id_reparacion, id_usuario, descripcion_problema, fecha_solicitud, estado
+
+Tabla: Cotizaciones
+id_cotizacion, id_usuario, fecha_cotizacion, total_estimado, estado
+
+Tabla: Carrito
+id_carrito, id_usuario, fecha_creacion
+
+Tabla: CarritoDetalle
+id_detalle, id_carrito, id_producto, cantidad
